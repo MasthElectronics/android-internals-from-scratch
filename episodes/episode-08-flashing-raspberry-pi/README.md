@@ -2,7 +2,7 @@
 
 This episode flashes the image from Episode 7 to a microSD card with Balena Etcher, boots the Raspberry Pi 4, and checks the running Android 14 system over ADB. You will be able to confirm the device product, Android version, and kernel architecture.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/tHGTKp4LnzI?si=u_6yQEcLf2uyVfqE]
 
 ## Requirements
 
