@@ -2,7 +2,7 @@
 
 This episode shows how Zygote starts, preloads framework classes, and forks new app processes on the Raspberry Pi 4, with the matching source in AOSP.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/j7YLRx0rDlw?si=r0oaue3wRSVUfFwB]
 
 ## Requirements
 
