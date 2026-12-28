@@ -2,7 +2,7 @@
 
 This episode checks the machine, installs the build dependencies, the repo tool, and Git, then verifies the toolchain for building Android 14 for Raspberry Pi 4.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/H6Ofp7ZOEuI?si=KOTwpQJrQKpqeqj3]
 
 ## Requirements
 
