@@ -2,7 +2,13 @@
 
 Query the power state of a Raspberry Pi 4 with adb: wakefulness, wake locks, suspend blockers, screen timeouts, the Doze state machine, and the sleep and wake keys.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:**
+
+- **Part 1:** [https://youtu.be/8z5kZKTOx0o?si=n0cmM464Y5R7CC49]
+- **Part 2:** [https://youtu.be/upsRpRvWeRs?si=Rwnull7j_CATar7D]
+- **Part 3:** [https://youtu.be/8gNge7ESohw?si=mnNZf8few6nfwYx1]
+- **Part 4:** [https://youtu.be/_sG1DHMpVCw?si=5ckxXMessFu0SQ9p]
+- **Part 5:** [https://youtu.be/58nx8VaT3Mg?si=Q9uzsqut09brQpQX]
 
 ## Requirements
 
