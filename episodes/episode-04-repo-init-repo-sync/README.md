@@ -2,7 +2,7 @@
 
 This episode creates the source directory, runs `repo init` with the Android 14 manifest, adds the raspberry-vanilla local manifest, and syncs the full source tree.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/ESgE3bNhix4?si=3QN3AvCk76y19dwq]
 
 ## Requirements
 
