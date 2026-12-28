@@ -2,7 +2,10 @@
 
 Query the package registry on a Raspberry Pi 4 with adb: intent resolution, installed packages, permissions, APEX modules, shared UIDs, and the matching window state.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:**
+    **Part 1:** [https://youtu.be/f7-YPYMAdMI?si=JG_pn6_U_Xr0NXo_]
+    **Part 2:** [https://youtu.be/XePYLInCTew?si=urW7YBS4bcg6xEE_]
+    **Part 3:** [https://youtu.be/46WB1S0mws4?si=cb6XBtqPaqZsrsOU]
 
 ## Requirements
 
