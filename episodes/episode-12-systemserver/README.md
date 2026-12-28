@@ -2,7 +2,7 @@
 
 This episode inspects the SystemServer process on the Raspberry Pi 4, lists its services, reads boot logs, and reads the SystemServer source in AOSP.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/WP4CBfBVoBM?si=0vFS6WLk7Ym6gxmT]
 
 ## Requirements
 
