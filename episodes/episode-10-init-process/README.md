@@ -2,7 +2,7 @@
 
 This episode shows how init runs as PID 1 on the Raspberry Pi 4, how its scripts are laid out, and where its source lives in AOSP.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/uzAouCS9Y4k?si=_fGZ9_T5LcAfI7J4]
 
 ## Requirements
 
