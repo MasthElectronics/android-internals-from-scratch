@@ -2,7 +2,7 @@
 
 This episode shows the Raspberry Pi 4 test setup and uses ADB to inspect the running Android system: kernel, processes, and system properties.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/Y9sFwLRmvck?si=uZDv2dtVWt9hkgC6]
 
 ## Requirements
 
