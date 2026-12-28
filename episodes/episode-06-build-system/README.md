@@ -2,7 +2,7 @@
 
 This episode covers the Soong build system, Ninja, and `Android.bp` files. You will be able to read module definitions, load the build environment, start an image build, and build a single module with `mm` and `mmm`.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/jlzivKIi4VI?si=N2eESpkf96Y7W6pW]
 
 ## Requirements
 
