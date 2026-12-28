@@ -2,7 +2,7 @@
 
 This episode walks the top-level layout of the AOSP tree. You will be able to find any Android layer in the source and open its key files from the terminal.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/rU5_PGAtqyo?si=4ee94vz7ti9uH58f]
 
 ## Requirements
 
