@@ -2,7 +2,10 @@
 
 Inspect the window stack on a Raspberry Pi 4 with adb: windows, layers, display size and rotation, tokens, SurfaceFlinger composition, and the power-related dumps that drive them.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:**
+
+- **Part 1:** [https://youtu.be/G7d1PiBQZWQ?si=yMPQbxQuRvQBwBAV]
+- **Part 2:** [https://youtu.be/dFCv4BqOeas?si=_qDz8j3lOWO5bij4]
 
 ## Requirements
 
