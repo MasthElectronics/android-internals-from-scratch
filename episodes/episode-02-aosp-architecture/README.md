@@ -2,7 +2,7 @@
 
 This episode maps each Android architecture layer to its directory in the AOSP source tree and checks the running system services with ADB.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/-_JhmYdlbFw?si=uliBzoHjuMzIBqGb]
 
 ## Requirements
 
