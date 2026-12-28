@@ -2,7 +2,7 @@
 
 Inspect the running ActivityManagerService on a Raspberry Pi 4 with adb: its process, services, OOM priorities, broadcasts, providers, and focus.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/iS76QZmEX2o?si=Y3SMd-Rxis05eBpt]
 
 ## Requirements
 
