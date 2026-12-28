@@ -2,7 +2,7 @@
 
 This episode runs the full AOSP build for the Raspberry Pi 4 and inspects the output. You will be able to build `boot.img`, `system.img`, and `vendor.img` from source and find the output images.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/I87lYnHsGn8?si=Yb4riP-bLXxFkldK]
 
 ## Requirements
 
