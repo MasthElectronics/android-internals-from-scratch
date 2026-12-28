@@ -2,7 +2,7 @@
 
 This episode walks through the Android boot sequence on a Raspberry Pi 4 and shows how to inspect each stage from the host with ADB.
 
-**Watch:** [ADD YOUTUBE LINK]
+**Watch:** [https://youtu.be/2_Yk9gquhhg?si=FQjTpDGZDd9AT2Ke]
 
 ## Requirements
 
